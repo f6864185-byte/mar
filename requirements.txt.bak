@@ -1,0 +1,15 @@
+requests
+urllib3
+PyJWT
+psutil
+protobuf>=6.30.0,<7
+google-play-scraper
+protobuf-decoder
+aiohttp
+httpx
+pytz
+cfonts
+pycryptodome
+
+yt-dlp
+imageio-ffmpeg
